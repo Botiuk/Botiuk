@@ -1,4 +1,4 @@
-Hi there 👋. I am Svitlana Botiuk, and my higher education is in electrical engineering 🎓. However, I am currently learning web programming as a hobby. Here is [my resume](https://drive.google.com/file/d/1QUyMrOLSJc07Y5epDclzPaTN2UwQYdLm/view?usp=sharing). Fun fact about me ☺️: Since 2019, I have taken photos 📷 and written text 📄 reports on amateur sports competitions (mostly soccer ⚽) and posted them on my [Facebook blog](https://facebook.com/fzvphoto).
+Hi there 👋. I am Svitlana Botiuk, and my higher education is in electrical engineering 🎓. However, I am currently learning web programming as a hobby. Fun fact about me ☺️: Since 2019, I have taken photos 📷 and written text 📄 reports on amateur sports competitions (mostly soccer ⚽) and posted them on my [Facebook blog](https://facebook.com/fzvphoto).
 
 📫 How to reach me:
 <p align="center">
