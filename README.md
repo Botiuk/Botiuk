@@ -11,12 +11,6 @@ Hi there 👋. I am Svitlana Botiuk, and my higher education is in electrical en
   <img src="https://skillicons.dev/icons?i=autocad,ps,pr,mint,vscode,discord,git,html,css,bootstrap,tailwind,mysql,postgres,ruby,rails" />
 </p>
 
-### My stats:
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Botiuk&layout=donut&theme=solarized-dark" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Botiuk&show_icons=true&theme=solarized-dark" />
-</p>
-
 <!--
 **Botiuk/Botiuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
